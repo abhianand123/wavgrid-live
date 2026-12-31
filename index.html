@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAVGRID // STANDBY</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 20px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: #0D0D0E; color: #F4F4F5;
+    }
+    .unit {
+      width: 100%; max-width: 420px; background: #161618; border: 1px solid #2A2A2E;
+      border-radius: 2px; overflow: hidden;
+    }
+    .bar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 12px; background: #09090A; border-bottom: 1px solid #2A2A2E;
+      font-size: 11px; letter-spacing: 0.14em; color: #71717A;
+    }
+    .dot { width: 8px; height: 8px; background: #FFB800; display: inline-block; margin-right: 6px; }
+    .body { padding: 22px 20px; }
+    h1 { margin: 0 0 8px; font-size: 20px; letter-spacing: 0.18em; font-weight: 700; }
+    p { margin: 0; color: #A1A1AA; font-size: 12px; line-height: 1.5; }
+    .meta {
+      margin-top: 16px; padding-top: 12px; border-top: 1px solid #2A2A2E;
+      font-size: 10px; line-height: 1.6; color: #71717A;
+    }
+    .meta a { color: #D4D4D8; text-decoration: none; }
+    .meta a:hover { color: #FF4D00; }
+  </style>
+</head>
+<body>
+  <div class="unit">
+    <div class="bar">
+      <span><span class="dot"></span>WAVGRID WG-01</span>
+      <span>STANDBY</span>
+    </div>
+    <div class="body">
+      <h1>WAVGRID</h1>
+      <p>Waiting for the server node to publish its live tunnel URL. Refresh once <code>tunnel-updater.mjs</code> starts.</p>
+      <div class="meta">
+        DEV: <a href="https://github.com/abhianand123">Abhi Anand</a> /
+        <a href="https://www.instagram.com/sabra.wav18/">@sabra.wav18</a> /
+        <a href="https://www.instagram.com/begusaraikebhatar/">@begusaraikebhatar</a> /
+        <a href="https://www.instagram.com/abhiiihuuuuuu/">@abhiiihuuuuuu</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
