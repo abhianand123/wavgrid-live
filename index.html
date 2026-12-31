@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WAVGRID // STANDBY</title>
+  <title>WAVGRID // CONNECTING</title>
+  <meta http-equiv="refresh" content="1;url=https://subdivision-fitness-hottest-northwest.trycloudflare.com" />
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
@@ -21,10 +22,16 @@
       padding: 8px 12px; background: #09090A; border-bottom: 1px solid #2A2A2E;
       font-size: 11px; letter-spacing: 0.14em; color: #71717A;
     }
-    .dot { width: 8px; height: 8px; background: #FFB800; display: inline-block; margin-right: 6px; }
+    .dot { width: 8px; height: 8px; background: #FF4D00; display: inline-block; margin-right: 6px; }
     .body { padding: 22px 20px; }
     h1 { margin: 0 0 8px; font-size: 20px; letter-spacing: 0.18em; font-weight: 700; }
-    p { margin: 0; color: #A1A1AA; font-size: 12px; line-height: 1.5; }
+    p { margin: 0 0 18px; color: #A1A1AA; font-size: 12px; line-height: 1.5; }
+    a.btn {
+      display: block; text-align: center; padding: 11px 16px; border-radius: 2px;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      text-decoration: none; color: #09090A; background: #FF4D00;
+      border: 1px solid #FF7A3D;
+    }
     .meta {
       margin-top: 16px; padding-top: 12px; border-top: 1px solid #2A2A2E;
       font-size: 10px; line-height: 1.6; color: #71717A;
@@ -32,17 +39,28 @@
     .meta a { color: #D4D4D8; text-decoration: none; }
     .meta a:hover { color: #FF4D00; }
   </style>
+  <script>
+    (function () {
+      var base = "https://subdivision-fitness-hottest-northwest.trycloudflare.com";
+      var params = new URLSearchParams(window.location.search);
+      var room = params.get("room");
+      var target = room && /^\d{6}$/.test(room) ? base + "/room/" + room : base + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
 </head>
 <body>
   <div class="unit">
     <div class="bar">
       <span><span class="dot"></span>WAVGRID WG-01</span>
-      <span>STANDBY</span>
+      <span>LIVE REDIRECT</span>
     </div>
     <div class="body">
       <h1>WAVGRID</h1>
-      <p>Waiting for the server node to publish its live tunnel URL. Refresh once <code>tunnel-updater.mjs</code> starts.</p>
+      <p>Routing your session to the active synchronized audio node...</p>
+      <a class="btn" id="open-link" href="https://subdivision-fitness-hottest-northwest.trycloudflare.com">OPEN WAVGRID</a>
       <div class="meta">
+        SYNCED: 2026-12-31T18:19:13.552Z<br/>
         DEV: <a href="https://github.com/abhianand123">Abhi Anand</a> /
         <a href="https://www.instagram.com/sabra.wav18/">@sabra.wav18</a> /
         <a href="https://www.instagram.com/begusaraikebhatar/">@begusaraikebhatar</a> /
